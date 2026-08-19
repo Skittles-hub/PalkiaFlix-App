@@ -1,0 +1,28 @@
+{
+  "videos": [
+    {
+      "id": "1",
+      "titulo": "Dark Odyssey (Extreme Demon) by JonathanGD",
+      "descripcion": "Adéntrate en la oscuridad con uno de los niveles más icónicos y exhaustivos. Dark Odyssey de JonathanGD es un Extreme Demon XXL que combina una decoración espectacular con timings milimétricos. Prepara tus reflejos para sobrevivir a más de 6 minutos de tensión absoluta y un final que no perdona.",
+      "url": "http://10.0.2.2:3000/Videos/video1.mp4",
+      "category": "Extreme Demons XXL",
+      "thumbnailUrl": "http://10.0.2.2:3000/Portadas/video1.jpg"
+    },
+    {
+      "id": "2",
+      "titulo": "Future Funk by JonathanGD",
+      "descripcion": "Un clásico del diseño moderno. Future Funk te transporta a una estética retro-vaporwave con una dificultad desafiante pero justa. Mantén el ritmo en este viaje visual y auditivo de nivel Insane Demon.",
+      "url": "http://10.0.2.2:3000/Videos/future_funk.mp4",
+      "category": "Insane Demons",
+      "thumbnailUrl": "http://10.0.2.2:3000/Portadas/future_funk.webp"
+    },
+    {
+      "id": "3",
+      "titulo": "The Eschaton by Xender Game",
+      "descripcion": "Una obra maestra de la animación en Geometry Dash. Enfréntate a jefes colosales en este Bossfight level que redefine lo que es posible dentro del editor de niveles. Una experiencia cinematográfica pura.",
+      "url": "http://10.0.2.2:3000/Videos/the_eschaton.mp4",
+      "category": "Bossfight Levels",
+      "thumbnailUrl": "http://10.0.2.2:3000/Portadas/the_eschaton.jpg"
+    }
+  ]
+}
