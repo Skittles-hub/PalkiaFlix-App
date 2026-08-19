@@ -29,7 +29,7 @@ El proyecto implementa una arquitectura Cliente-Servidor con un enfoque en la ef
 
 **Nota Importante sobre los Videos:** 
 Debido a los límites de tamaño de GitHub (100 MB por archivo), los recursos multimedia de alta calidad se alojan externamente. 
-1. Descargue los archivos `.mp4` desde el siguiente enlace seguro: `[ENLACE_A_TUS_VIDEOS_AQUI]`
+1. Descargue los archivos `.mp4` desde el siguiente enlace seguro: `(https://drive.google.com/drive/folders/1QguhhFDj9FW2oF3FC9cijhu0INmAnmDT)`
 2. Coloque los videos descargados dentro de la carpeta `/Videos/` en la raíz de este servidor.
 3. Abrir una terminal (Símbolo del sistema o PowerShell) en la carpeta raíz del servidor (`ServidorPalkiaFlix`).
 4. Es indispensable ejecutar el script principal para activar el soporte de video: `py main.py`
